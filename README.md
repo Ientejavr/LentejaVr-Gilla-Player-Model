@@ -1,2 +1,20 @@
 # LentejaVr-Gilla-Player-Model
 The Best Gilla Player Model in the World Right Now
+
+A custom Gilla Playermodel made by **LentejaVR**, designed to provide a better experience for creators and players.
+
+The model focuses on visual quality, improved lighting and a cleaner overall appearance, making it especially useful for creating high-quality screenshots, renders and professional YouTube thumbnails.
+
+### Features
+- Improved lighting compared to standard player models.
+- Reduced bugs and visual issues.
+- Cleaner model appearance.
+- High-quality visuals for content creation.
+- Great for professional YouTube thumbnails.
+- Designed with creators in mind.
+- Easy to use and integrate into your Gilla setup.
+
+### Made for creators.
+Whether you're making thumbnails, capturing screenshots or simply want a different look in Gilla, this playermodel is a great alternative.
+
+**Created by LentejaVR.**
