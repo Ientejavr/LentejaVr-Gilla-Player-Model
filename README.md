@@ -18,3 +18,4 @@ The model focuses on visual quality, improved lighting and a cleaner overall app
 Whether you're making thumbnails, capturing screenshots or simply want a different look in Gilla, this playermodel is a great alternative.
 
 **Created by LentejaVR.**
+<img width="765" height="703" alt="image" src="https://github.com/user-attachments/assets/e4bcacf6-2013-4dc5-9d83-ec35c6bb7ee1" />
